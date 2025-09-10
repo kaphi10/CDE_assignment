@@ -1,0 +1,8 @@
+data/
+transformed/
+moved_data/
+raw/
+extract.sh
+logs/
+Gold/
+postgres_data.sh
