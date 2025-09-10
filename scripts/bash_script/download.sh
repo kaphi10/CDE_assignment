@@ -1,5 +1,7 @@
 #!/bin/bash
 
+# Downloading file from a github link, trasforming the downloaded csv
+
 # Set up logging
 LOG_DIR="$FILE_DIR/logs"
 mkdir -p "$LOG_DIR"

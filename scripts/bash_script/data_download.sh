@@ -8,7 +8,7 @@ DB_HOST="localhost"
 DB_PORT="5432"
 
 
-# Find psql.exe path
+# Find psql.exe path, this will be used to access the postgres db
 PSQL_PATH=""
 PSQL_PATHS=(
     "/c/Program Files/PostgreSQL/16/bin/psql.exe"
@@ -38,7 +38,7 @@ echo "PostgreSQL CSV Import Script for Windows"
 echo "Started: $(date)"
 echo "========================================"
 
-# Function to execute SQL with full path
+# Function to execute SQL with psql library
 execute_sql() {
     local database="$1"
     local sql_command="$2"
